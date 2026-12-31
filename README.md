@@ -1,21 +1,49 @@
-# Parser ONP
+# Math Expression Parser (ONP)
+
+Aplikacja konsolowa napisana w języku C#, umożliwiająca konwersję wyrażeń matematycznych do odwrotnej notacji polskiej (ONP) oraz obliczanie ich wartości dla podanej zmiennej `x`.
 
 Projekt zaliczeniowy zrealizowany w ramach laboratoriów z przedmiotu **Wprowadzenie do informatyki** na Uniwersytecie Ekonomicznym w Katowicach.
 
-## Opis projektu
+## Funkcjonalności
 
-Program służy do obliczania wartości wyrażeń matematycznych zapisanych w odwrotnej notacji polskiej (ONP), wykorzystując strukturę danych stos.
+- Konwersja wyrażeń matematycznych do ONP.
+- Uwzględnianie priorytetów operatorów matematycznych.
+- Podstawianie wartości zmiennej `x`.
+- Obsługa niejawnego mnożenia, np. `4x`.
+- Obsługa dodawania, odejmowania, mnożenia, dzielenia oraz potęgowania.
+- Wykrywanie niepoprawnych wyrażeń i dzielenia przez zero.
 
-## Przykład
+## Przykład działania
 
-- Wyrażenie: `2 3 + 4 *`
-- Wynik: `20`
+**Dane wejściowe:**
 
-## Realizacja
+- Funkcja: `y = 4x^2 + 3x + 2`
+- Wartość x: `2`
 
-Większość kodu napisałem samodzielnie, w tym logikę obsługi operatorów matematycznych. Przy implementacji operacji dodawania i pobierania elementów ze stosu skorzystałem ze wsparcia.
+**Wynik:**
 
-Projekt pozwolił mi poszerzyć wiedzę z zakresu algorytmiki oraz praktycznego wykorzystania stosu.
+- Przygotowana funkcja: `4*x^2+3*x+2`
+- Zapis ONP: `4 2 2 ^ * 3 2 * + 2 +`
+- Wartość funkcji: `24`
+
+## Wykorzystane zagadnienia
+
+- Stosy (`Stack`)
+- Listy (`List`)
+- Słowniki (`Dictionary`)
+- Algorytm konwersji wyrażeń do ONP
+- Operacje na ciągach znaków
+- Walidacja danych wejściowych
+
+## Realizacja projektu
+
+Większość kodu, w tym mechanizm konwersji wyrażeń do ONP, obsługę priorytetów oraz logikę wykonywania działań matematycznych, zaimplementowałem samodzielnie.
+
+Przy implementacji mechanizmu dodawania i pobierania operandów ze stosu skorzystałem ze wsparcia.
+
+## Ograniczenia
+
+Obecna wersja programu nie obsługuje nawiasów, ujemnych stałych liczbowych ani liczb dziesiętnych w wyrażeniu wejściowym.
 
 ## Technologie
 
